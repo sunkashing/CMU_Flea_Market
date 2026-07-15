@@ -1,4 +1,4 @@
-django-haystack==3.0b1
+django-haystack==3.4.0
 whoosh
 googlemaps
 django-paypal
